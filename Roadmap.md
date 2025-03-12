@@ -7,9 +7,13 @@
 - Unit tests
 - Define containers for development and testing subsystems
 
+## Entity Resolution
+
+- Use Senzing's tool to introduce an entity resolution quality assessment step into the GraphRAG example
+
 ## Production
 
-- Document production deployment
+- Document and prove the path to production deployment
 
 ## Actors, etc
 
