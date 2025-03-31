@@ -16,8 +16,14 @@
 
 - Define and demonstrate pattern for publishing document enrichments derived from HF datasets
 
+## Knowledge Graph
+
+- Explore whether Pydantic's Graph class could be useful
+- Graph visualization
+
 ## Entity Resolution
 
+- Implement more sophisticated entity resoluion for Legal/GraphRAG example
 - Use Senzing's tool to introduce an entity resolution quality assessment step into the GraphRAG example
 
 ## Production
