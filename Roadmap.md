@@ -1,11 +1,20 @@
 ## Documentation
 
 - Summarize interfaces between the subsystems in terms of python method signatures.
+- Code of conduct
 
 ## CI/CD, Development
 
-- Unit tests
+- Build out unit tests
 - Define containers for development and testing subsystems
+
+## Document processing
+
+- Demonstrate use of [Docling](https://github.com/docling-project/docling) for document processing
+
+## Publish document enrichments
+
+- Define and demonstrate pattern for publishing document enrichments derived from HF datasets
 
 ## Entity Resolution
 
