@@ -26,6 +26,12 @@
 - Implement more sophisticated entity resoluion for Legal/GraphRAG example
 - Use Senzing's tool to introduce an entity resolution quality assessment step into the GraphRAG example
 
+## Application Integration Patterns
+
+- Chat integrations: Slack, Discord, etc
+- Document editor integrations
+- IDE integrations
+
 ## Production
 
 - Document and prove the path to production deployment
