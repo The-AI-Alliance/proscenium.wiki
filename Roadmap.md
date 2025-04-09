@@ -1,3 +1,15 @@
+## Demo
+
+- Better question for graph rag example (use caseref properly)
+- More narration (and links to domain config) in notebook
+- links to `demo.domains.*` from `README.md` and individual notebooks
+
+## Query Handling
+
+- Store queries and their references in graph db
+- Resolve entity references in queries
+
+
 ## Documentation
 
 - Summarize interfaces between the subsystems in terms of python method signatures.
@@ -5,8 +17,15 @@
 
 ## CI/CD, Development
 
+- Test notebooks (local initially, then as gh action)
+- Give repo enough secrets to execute integration tests and notebooks
 - Build out unit tests
 - Define containers for development and testing subsystems
+
+## Release python
+
+- Factor dependencies into extras
+- publish to pypi
 
 ## Document processing
 
